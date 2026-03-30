@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318211421802",
+    "project_id": "messageme-app-dad60",
+    "storage_bucket": "messageme-app-dad60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318211421802:android:24b860c200e2cf8ab47c13",
+        "android_client_info": {
+          "package_name": "huzaifa.khashan.message_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdsOf7CBaY1CaHcAelA2yPImEi2qmEBRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
